@@ -1,0 +1,271 @@
+{
+  "project": "2026 - The Year that belonged to us",
+  "opening": {
+    "hero": "elements/opening/hero/hero.jpg",
+    "music": "elements/opening/music/background-music.mp3",
+    "title": "2026 - The Year that belonged to us.",
+    "personal_line": "For my 11:11 wish."
+  },
+  "months": [
+    {
+      "month": "January",
+      "events": [
+        {
+          "name": "Birthday",
+          "photos": [
+            "elements/january/birthday/birthday-01.jpeg",
+            "elements/january/birthday/birthday-02.jpeg",
+            "elements/january/birthday/birthday-03.jpeg"
+          ],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "month": "February",
+      "events": [
+        {
+          "name": "Delhi Surprise",
+          "photos": [
+            "elements/february/delhi-surprise/delhi-surprise-01.jpeg",
+            "elements/february/delhi-surprise/delhi-surprise-02.jpeg"
+          ],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "month": "March",
+      "events": [
+        {
+          "name": "Long Distance",
+          "photos": [
+            "elements/march/long-distance/long-distance-01.jpeg",
+            "elements/march/long-distance/long-distance-02.jpeg",
+            "elements/march/long-distance/long-distance-03.jpeg"
+          ],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "month": "April",
+      "events": [
+        {
+          "name": "Reunion Date",
+          "photos": [
+            "elements/april/reunion-01.jpg"
+          ],
+          "videos": [
+            "elements/april/reunion-video-01.mp4"
+          ]
+        }
+      ]
+    },
+    {
+      "month": "May",
+      "events": [
+        {
+          "name": "Date One",
+          "photos": [
+            "elements/may/date-one/date-one-01.jpg"
+          ],
+          "videos": []
+        },
+        {
+          "name": "Date Two",
+          "photos": [],
+          "videos": [
+            "elements/may/date-two/date-two-01.mp4"
+          ]
+        },
+        {
+          "name": "Love Letter",
+          "photos": [
+            "elements/may/love-letter/love-letter-01.jpg"
+          ],
+          "videos": []
+        },
+        {
+          "name": "Random Moments",
+          "photos": [
+            "elements/may/random-moments/random-01.jpg",
+            "elements/may/random-moments/random-02.jpg"
+          ],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "month": "June",
+      "events": [
+        {
+          "name": "Family Approval",
+          "photos": [],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "month": "July",
+      "events": [
+        {
+          "name": "Roka - 22 July",
+          "photos": [
+            "elements/july/roka-22-july/roka-01.jpg",
+            "elements/july/roka-22-july/roka-02.jpg",
+            "elements/july/roka-22-july/roka-03.jpg",
+            "elements/july/roka-22-july/roka-04.jpg",
+            "elements/july/roka-22-july/roka-05.jpg"
+          ],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "month": "August",
+      "events": [
+        {
+          "name": "Name on Hands",
+          "photos": [
+            "elements/august/name-on-hands/name-on-hands-01.jpg"
+          ],
+          "videos": []
+        },
+        {
+          "name": "One Month Anniversary",
+          "photos": [
+            "elements/august/one-month-anniversary/anniversary-01.jpg"
+          ],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "month": "September",
+      "events": [
+        {
+          "name": "Wedding Shopping",
+          "photos": [
+            "elements/september/wedding-shopping/shopping-01.jpg",
+            "elements/september/wedding-shopping/shopping-02.jpg"
+          ],
+          "videos": []
+        },
+        {
+          "name": "Family Gathering",
+          "photos": [
+            "elements/september/family-gathering/family-01.jpg",
+            "elements/september/family-gathering/family-02.jpg"
+          ],
+          "videos": []
+        },
+        {
+          "name": "First Ice Skating Date After Roka",
+          "photos": [],
+          "videos": [
+            "elements/september/ice-skating/skating-01.mp4",
+            "elements/september/ice-skating/skating-02.mp4",
+            "elements/september/ice-skating/skating-03.mp4"
+          ]
+        }
+      ]
+    },
+    {
+      "month": "October",
+      "events": [
+        {
+          "name": "Wedding Dates",
+          "photos": [
+            "elements/october/wedding-dates/wedding-date-01.jpg",
+            "elements/october/wedding-dates/wedding-date-02.jpg",
+            "elements/october/wedding-dates/wedding-date-03.jpg",
+            "elements/october/wedding-dates/wedding-date-04.jpg",
+            "elements/october/wedding-dates/wedding-date-05.jpg"
+          ],
+          "videos": []
+        },
+        {
+          "name": "First Karva Chauth Together",
+          "photos": [
+            "elements/october/karva-chauth/karva-chauth-01.jpg",
+            "elements/october/karva-chauth/karva-chauth-02.jpg",
+            "elements/october/karva-chauth/karva-chauth-03.jpg",
+            "elements/october/karva-chauth/karva-chauth-04.jpg",
+            "elements/october/karva-chauth/karva-chauth-05.jpg",
+            "elements/october/karva-chauth/karva-chauth-06.jpg"
+          ],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "month": "November",
+      "events": [
+        {
+          "name": "Megha Birthday - 11 November",
+          "photos": [
+            "elements/november/megha-birthday/birthday-01.jpg",
+            "elements/november/megha-birthday/birthday-02.jpg",
+            "elements/november/megha-birthday/birthday-03.jpg",
+            "elements/november/megha-birthday/birthday-04.jpg"
+          ],
+          "videos": []
+        },
+        {
+          "name": "Wedding Event",
+          "photos": [
+            "elements/november/wedding-event/wedding-event-01.jpg",
+            "elements/november/wedding-event/wedding-event-02.jpg",
+            "elements/november/wedding-event/wedding-event-03.jpg",
+            "elements/november/wedding-event/wedding-event-04.jpg",
+            "elements/november/wedding-event/wedding-event-05.jpg",
+            "elements/november/wedding-event/wedding-event-06.jpg"
+          ],
+          "videos": []
+        },
+        {
+          "name": "Goa Pre-Wedding Trip",
+          "photos": [
+            "elements/november/goa-trip/goa-01.jpeg",
+            "elements/november/goa-trip/goa-02.jpeg",
+            "elements/november/goa-trip/goa-03.jpeg",
+            "elements/november/goa-trip/goa-04.jpeg",
+            "elements/november/goa-trip/goa-05.jpeg",
+            "elements/november/goa-trip/goa-06.jpeg",
+            "elements/november/goa-trip/goa-07.jpeg",
+            "elements/november/goa-trip/goa-08.jpg",
+            "elements/november/goa-trip/goa-09.jpg",
+            "elements/november/goa-trip/goa-10.jpg"
+          ],
+          "videos": [
+            "elements/november/goa-trip/goa-video-01.mp4",
+            "elements/november/goa-trip/goa-video-02.mp4",
+            "elements/november/goa-trip/goa-video-03.mp4"
+          ]
+        }
+      ]
+    },
+    {
+      "month": "December",
+      "events": [
+        {
+          "name": "Everyday Moments",
+          "photos": [
+            "elements/december/everyday-moments/everyday-01.jpg",
+            "elements/december/everyday-moments/everyday-02.jpg",
+            "elements/december/everyday-moments/everyday-03.jpg"
+          ],
+          "videos": []
+        },
+        {
+          "name": "Christmas",
+          "photos": [
+            "elements/december/christmas/christmas-01.jpg"
+          ],
+          "videos": []
+        }
+      ]
+    }
+  ]
+}
